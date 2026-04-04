@@ -38,3 +38,7 @@ vim.api.nvim_create_autocmd("TextYankPost", {
     })
   end,
 })
+
+-- Search config
+vim.opt.ignorecase = true
+vim.opt.smartcase = true
